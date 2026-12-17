@@ -1,0 +1,9 @@
+Project Atlas - status update, 14 March 2027
+
+The team finished the data migration for 3 of the 5 planned regions. The Northern region was
+completed on 2027-03-02 and the Baltic region on 2027-03-09. The migration of the remaining two
+regions is planned for April and depends on approval from the security team.
+
+Budget: 120000 EUR were approved, 74500 EUR have been spent so far. Anna Kowalska leads the
+project, and Jan Nowak is responsible for the security review. The main risk is the delay of the
+security review, which could move the final release from 30 April to the middle of May.

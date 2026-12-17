@@ -1,0 +1,11 @@
+Order ID: 10265
+Ship Name: Blondel pere et fils
+Ship Address: 24, place Kleber
+Ship City: Strasbourg, France
+Customer Name: Blondesddsl pere
+Order Date: 2016-07-25
+Shipped Date: 2016-08-12
+Items:
+Alice Mutton 30 x 31.2 = 936.0
+Outback Lager 20 x 12.0 = 240.0
+Total Price: 1176.0
